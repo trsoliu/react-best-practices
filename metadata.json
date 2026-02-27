@@ -1,0 +1,40 @@
+{
+  "name": "react-dev-guide-cn",
+  "version": "1.0.0",
+  "description": "React 项目开发全流程指南（中文）",
+  "author": "trsoliu",
+  "license": "MIT",
+  "repository": "https://github.com/trsoliu/react-best-practices",
+  "tags": [
+    "react",
+    "typescript",
+    "zustand",
+    "tanstack-query",
+    "monorepo",
+    "turborepo",
+    "pnpm",
+    "vitest",
+    "playwright",
+    "testing-library",
+    "eslint",
+    "prettier",
+    "conventional-commits",
+    "changesets",
+    "chinese",
+    "best-practices",
+    "architecture",
+    "code-review",
+    "ci-cd",
+    "documentation"
+  ],
+  "language": "zh-CN",
+  "agents": [
+    "claude-code",
+    "cursor",
+    "cline",
+    "windsurf",
+    "codex",
+    "gemini-cli",
+    "github-copilot"
+  ]
+}
